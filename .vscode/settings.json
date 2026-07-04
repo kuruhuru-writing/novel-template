@@ -1,0 +1,10 @@
+{
+  "explorer.sortOrder": "default",
+  "explorer.sortOrderReverse": false,
+  "explorer.compactFolders": false,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "editor.wordWrap": "on",
+  "markdown.preview.breaks": true
+}

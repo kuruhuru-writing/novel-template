@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE-local
+.idea/
+.vscode/*.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated current manuscript
+08-output/manuscript.md
+
+# Temporary agent work
+90-system/agent-work/tmp/
+90-system/agent-work/cache/
+
+# Temporary rename files
+**/.novel-tmp-*
